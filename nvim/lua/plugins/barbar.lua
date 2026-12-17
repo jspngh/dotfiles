@@ -10,5 +10,5 @@ return {
         -- insert_at_start = true,
         -- …etc.
     },
-    version = "1.9.1",
+    version = "337ecfadb8bf005050990bf2f624dc4fc828dabd",
 }
